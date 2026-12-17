@@ -1,0 +1,142 @@
+[
+ {
+  "id": 1034901,
+  "name": "Bardock Super Saiyan",
+  "title": "Puissance dorée déchaînée",
+  "rar": "LR",
+  "type": "STR"
+ },
+ {
+  "id": 1034591,
+  "name": "Trunks Super Saiyan (jeune)",
+  "title": "Un destin qui commence à basculer",
+  "rar": "LR",
+  "type": "AGL"
+ },
+ {
+  "id": 1034201,
+  "name": "Son Goku Super Saiyan 3",
+  "title": "Summum du combat",
+  "rar": "LR",
+  "type": "INT"
+ },
+ {
+  "id": 1034121,
+  "name": "Cell Parfait",
+  "title": "Maîtrise totale de la puissance",
+  "rar": "LR",
+  "type": "TEQ"
+ },
+ {
+  "id": 1034381,
+  "name": "Cell Max",
+  "title": "Calamité qui fait trembler le monde",
+  "rar": "LR",
+  "type": "AGL"
+ },
+ {
+  "id": 1034341,
+  "name": "Son Gohan (Beast)",
+  "title": "Terrifiante lueur du coup de grâce",
+  "rar": "LR",
+  "type": "TEQ"
+ },
+ {
+  "id": 1034071,
+  "name": "Son Gohan Super Saiyan (enfant)",
+  "title": "Déchaînement d'une puissance colossale",
+  "rar": "LR",
+  "type": "STR"
+ },
+ {
+  "id": 1033971,
+  "name": "Freezer (forme finale)",
+  "title": "Puissance maléfique du vrai souverain",
+  "rar": "LR",
+  "type": "PHY"
+ },
+ {
+  "id": 1034031,
+  "name": "Son Goku Super Saiyan",
+  "title": "Surpuissance du combattant en colère",
+  "rar": "LR",
+  "type": "AGL"
+ },
+ {
+  "id": 1033941,
+  "name": "Thalès",
+  "title": "L'arbre sacré suprême",
+  "rar": "LR",
+  "type": "TEQ"
+ },
+ {
+  "id": 1032771,
+  "name": "Son Goku",
+  "title": "Un Saiyan qui a dépassé ses limites",
+  "rar": "LR",
+  "type": "TEQ"
+ },
+ {
+  "id": 1034151,
+  "name": "Boo (petit)",
+  "title": "Présence hors norme",
+  "rar": "LR",
+  "type": "INT"
+ },
+ {
+  "id": 1033731,
+  "name": "Chaozu & Ginyu",
+  "title": "L'atout confié",
+  "rar": "LR",
+  "type": "STR"
+ },
+ {
+  "id": 1032711,
+  "name": "Lude",
+  "title": "Dieu de la destruction du culte de Lude",
+  "rar": "LR",
+  "type": "INT"
+ },
+ {
+  "id": 1034221,
+  "name": "Beerus",
+  "title": "Une force destructrice colossale",
+  "rar": "UR",
+  "type": "INT"
+ },
+ {
+  "id": 1034481,
+  "name": "Son Goku Super Saiyan 3 (ange)",
+  "title": "Une grande bataille dont le temps est compté",
+  "rar": "UR",
+  "type": "AGL"
+ },
+ {
+  "id": 1033821,
+  "name": "Son Goku Super Saiyan divin",
+  "title": "Une bataille épique au niveau divin",
+  "rar": "UR",
+  "type": "AGL"
+ },
+ {
+  "id": 1034731,
+  "name": "Great Saiyaman 2",
+  "title": "Châtiment spectaculaire",
+  "rar": "UR",
+  "type": "TEQ"
+ },
+ {
+  "id": 1034861,
+  "name": "M. Satan",
+  "title": "Exploits héroïques gravés dans la mémoire",
+  "rar": "UR",
+  "type": "INT"
+ },
+ {
+  "id": 1034871,
+  "name": "Son Goku Super Saiyan",
+  "title": "Une altération latente",
+  "rar": "UR",
+  "type": "AGL"
+ }
+]
