@@ -26,7 +26,7 @@ for c in json.load(open(ROOT / 'data/cards.json', encoding='utf-8')):
         jobs.append((f'{SRC}character/card/{a}/card_{a}_cutin.png', ROOT / f'assets/art/{a}.png'))
 for e in json.load(open(ROOT / 'data/events.json', encoding='utf-8')):
     if e.get('id'):
-        jobs.append((f'{SRC}banners/fr/event/eve_listbutton/myp_banner_event_{e["id"]}_2.png', ROOT / f'assets/events/{e["cat"]}-{e["id"]}.png'))
+        jobs.append((e.get('banner') or f'{SRC}banners/fr/event/eve_listbutton/myp_banner_event_{e["id"]}_2.png', ROOT / f'assets/events/{e["cat"]}-{e["id"]}.png'))
 
 bad = 0
 for n, (u, d) in enumerate(jobs, 1):
