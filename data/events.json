@@ -1,0 +1,765 @@
+[
+ {
+  "key": "story-1309",
+  "cat": "story",
+  "id": 1309,
+  "name": "Les histoires des super guerriers – Saga Dragon Ball",
+  "ds": 36
+ },
+ {
+  "key": "story-1311",
+  "cat": "story",
+  "id": 1311,
+  "name": "Les histoires des super guerriers – Saga Dragon Ball GT",
+  "ds": 34
+ },
+ {
+  "key": "story-1312",
+  "cat": "story",
+  "id": 1312,
+  "name": "Les histoires des super guerriers – Saga Dragon Ball Super",
+  "ds": 34
+ },
+ {
+  "key": "story-1313",
+  "cat": "story",
+  "id": 1313,
+  "name": "Les histoires des super guerriers – Saga Dragon Ball Z",
+  "ds": 33
+ },
+ {
+  "key": "story-1308",
+  "cat": "story",
+  "id": 1308,
+  "name": "Dragon Ball Daima",
+  "ds": 36
+ },
+ {
+  "key": "story-1314",
+  "cat": "story",
+  "id": 1314,
+  "name": "Commémoration du combattant – Vegeta, fier guerrier",
+  "ds": 21
+ },
+ {
+  "key": "story-1307",
+  "cat": "story",
+  "id": 1307,
+  "name": "Un démon apparaît ! Broly le Super Saiyan légendaire",
+  "ds": 18
+ },
+ {
+  "key": "story-1306",
+  "cat": "story",
+  "id": 1306,
+  "name": "Commémoration du combattant – Son Goku et le dieu de la destruction",
+  "ds": 22
+ },
+ {
+  "key": "story-355",
+  "cat": "story",
+  "id": 355,
+  "name": "Dragon Ball Super : Broly",
+  "ds": 29
+ },
+ {
+  "key": "story-335",
+  "cat": "story",
+  "id": 335,
+  "name": "Dragon Ball Super : la saga de la survie de l'Univers",
+  "ds": 28
+ },
+ {
+  "key": "story-328",
+  "cat": "story",
+  "id": 328,
+  "name": "Dragon Ball Super : la saga de Trunks du futur",
+  "ds": 23
+ },
+ {
+  "key": "story-354",
+  "cat": "story",
+  "id": 354,
+  "name": "L'aventure mystique",
+  "ds": 30
+ },
+ {
+  "key": "z-battles-217",
+  "cat": "z-battles",
+  "id": 217,
+  "name": "Extreme Z-Battle 217",
+  "ds": 34
+ },
+ {
+  "key": "z-battles-216",
+  "cat": "z-battles",
+  "id": 216,
+  "name": "Extreme Z-Battle 216 – Tapion & Minoshia",
+  "ds": 33
+ },
+ {
+  "key": "z-battles-215",
+  "cat": "z-battles",
+  "id": 215,
+  "name": "Extreme Z-Battle 215 – Bulma (enfant)",
+  "ds": 33
+ },
+ {
+  "key": "z-battles-214",
+  "cat": "z-battles",
+  "id": 214,
+  "name": "Extreme Z-Battle 214 – Boo (super)",
+  "ds": 33
+ },
+ {
+  "key": "z-battles-213",
+  "cat": "z-battles",
+  "id": 213,
+  "name": "Extreme Z-Battle 213 – Trunks Super Saiyan (jeune)",
+  "ds": 34
+ },
+ {
+  "key": "z-battles-212",
+  "cat": "z-battles",
+  "id": 212,
+  "name": "Extreme Z-Battle 212 – Son Goku SS & Son Gohan SS (enfant)",
+  "ds": 33
+ },
+ {
+  "key": "z-battles-211",
+  "cat": "z-battles",
+  "id": 211,
+  "name": "Extreme Z-Battle 211 – Saga de Namek 2",
+  "ds": 33
+ },
+ {
+  "key": "z-battles-210",
+  "cat": "z-battles",
+  "id": 210,
+  "name": "Extreme Z-Battle 210 – Goku, Vegeta & Trunks Super Saiyan",
+  "ds": 34
+ },
+ {
+  "key": "challenge-1737",
+  "cat": "challenge",
+  "id": 1737,
+  "name": "Red Zone",
+  "ds": 985
+ },
+ {
+  "key": "challenge-1738",
+  "cat": "challenge",
+  "id": 1738,
+  "name": "Bataille suprême grandiose",
+  "ds": 351
+ },
+ {
+  "key": "challenge-720",
+  "cat": "challenge",
+  "id": 720,
+  "name": "Super Battle Road suprême",
+  "ds": 709
+ },
+ {
+  "key": "challenge-710",
+  "cat": "challenge",
+  "id": 710,
+  "name": "Super Battle Road",
+  "ds": 540
+ },
+ {
+  "key": "challenge-713",
+  "cat": "challenge",
+  "id": 713,
+  "name": "L'Histoire sans fin de Dragon Ball",
+  "ds": 1097
+ },
+ {
+  "key": "challenge-701",
+  "cat": "challenge",
+  "id": 701,
+  "name": "Bataille infernale contre les BOSS !!",
+  "ds": 650
+ },
+ {
+  "key": "challenge-1768",
+  "cat": "challenge",
+  "id": 1768,
+  "name": "Campagne globale ! Batailles spéciales 2026",
+  "ds": 72
+ },
+ {
+  "key": "challenge-1769",
+  "cat": "challenge",
+  "id": 1769,
+  "name": "Recueil des combats épiques",
+  "ds": 66
+ },
+ {
+  "key": "challenge-1723",
+  "cat": "challenge",
+  "id": 1723,
+  "name": "Super coordination ! Compétition par équipes",
+  "ds": 52
+ },
+ {
+  "key": "challenge-1751",
+  "cat": "challenge",
+  "id": 1751,
+  "name": "Affrontement sérieux ! Bataille à pleine puissance 2",
+  "ds": 176
+ },
+ {
+  "key": "growth-1525",
+  "cat": "growth",
+  "id": 1525,
+  "name": "Héros portant le poids du destin",
+  "ds": 17
+ },
+ {
+  "key": "growth-319",
+  "cat": "growth",
+  "id": 319,
+  "name": "Plan d'extermination des héros",
+  "ds": 48
+ },
+ {
+  "key": "growth-716",
+  "cat": "growth",
+  "id": 716,
+  "name": "Zone Z suprême : Plan d'extermination des héros",
+  "ds": 54
+ },
+ {
+  "key": "growth-736",
+  "cat": "growth",
+  "id": 736,
+  "name": "Zone Z suprême : Saga GT",
+  "ds": 26
+ },
+ {
+  "key": "bonus-237",
+  "cat": "bonus",
+  "id": 237,
+  "name": "Combat de Gohan ! Porteur des haricots magiques de l'espoir",
+  "ds": 181
+ },
+ {
+  "key": "bonus-223",
+  "cat": "bonus",
+  "id": 223,
+  "name": "Apprenez, amusez-vous ! Rude entraînement de l'école Tortue",
+  "ds": 107
+ },
+ {
+  "key": "bonus-1229",
+  "cat": "bonus",
+  "id": 1229,
+  "name": "Chasse au trésor avec Lunch",
+  "ds": 31
+ },
+ {
+  "key": "challenge-1785",
+  "cat": "challenge",
+  "id": 1785,
+  "name": "Red Zone révisée – Saga Lignée diabolique",
+  "ds": 44
+ },
+ {
+  "key": "challenge-1786",
+  "cat": "challenge",
+  "id": 1786,
+  "name": "Hildegarn, monstre de la rancœur",
+  "ds": 16
+ },
+ {
+  "key": "challenge-1784",
+  "cat": "challenge",
+  "id": 1784,
+  "name": "Red Zone révisée – Saga Dragon Ball Super Beerus",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1782",
+  "cat": "challenge",
+  "id": 1782,
+  "name": "Red Zone révisée – Saga Ultimes rivaux",
+  "ds": 44
+ },
+ {
+  "key": "challenge-1765",
+  "cat": "challenge",
+  "id": 1765,
+  "name": "Red Zone révisée – Saga SUPER HERO",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1745",
+  "cat": "challenge",
+  "id": 1745,
+  "name": "Red Zone révisée – Saga GT",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1755",
+  "cat": "challenge",
+  "id": 1755,
+  "name": "Red Zone révisée – Saga DB XENOVERSE",
+  "ds": 44
+ },
+ {
+  "key": "challenge-773",
+  "cat": "challenge",
+  "id": 773,
+  "name": "Red Zone – Super Dragon Ball Heroes",
+  "ds": 90
+ },
+ {
+  "key": "challenge-1775",
+  "cat": "challenge",
+  "id": 1775,
+  "name": "Bataille suprême grandiose révisée – Cell Game",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1766",
+  "cat": "challenge",
+  "id": 1766,
+  "name": "Bataille suprême grandiose révisée – Saga DAIMA",
+  "ds": 34
+ },
+ {
+  "key": "challenge-1746",
+  "cat": "challenge",
+  "id": 1746,
+  "name": "Bataille suprême grandiose révisée – Survie de l'Univers",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1752",
+  "cat": "challenge",
+  "id": 1752,
+  "name": "Bataille suprême grandiose révisée – Contre les cinq grands Super Saiyans",
+  "ds": 33
+ },
+ {
+  "key": "challenge-1762",
+  "cat": "challenge",
+  "id": 1762,
+  "name": "Bataille suprême grandiose révisée – Le combat fratricide",
+  "ds": 34
+ },
+ {
+  "key": "challenge-1761",
+  "cat": "challenge",
+  "id": 1761,
+  "name": "Bataille suprême grandiose révisée – Combat des dieux",
+  "ds": 34
+ },
+ {
+  "key": "challenge-1778",
+  "cat": "challenge",
+  "id": 1778,
+  "name": "L'univers tout entier ! Survie météorique",
+  "ds": 31
+ },
+ {
+  "key": "challenge-1744",
+  "cat": "challenge",
+  "id": 1744,
+  "name": "Qui est l'adversaire ?! Un choc de titans",
+  "ds": 51
+ },
+ {
+  "key": "challenge-767",
+  "cat": "challenge",
+  "id": 767,
+  "name": "Voir c'est croire ! Amélioration des mémoires de soutien",
+  "ds": 147
+ },
+ {
+  "key": "challenge-1743",
+  "cat": "challenge",
+  "id": 1743,
+  "name": "11e anniversaire ! Batailles spéciales Partie 2",
+  "ds": 24
+ },
+ {
+  "key": "challenge-1742",
+  "cat": "challenge",
+  "id": 1742,
+  "name": "11e anniversaire ! Batailles spéciales Partie 1",
+  "ds": 24
+ },
+ {
+  "key": "challenge-1716",
+  "cat": "challenge",
+  "id": 1716,
+  "name": "Affrontement sérieux ! Bataille à pleine puissance",
+  "ds": 90
+ },
+ {
+  "key": "challenge-1728",
+  "cat": "challenge",
+  "id": 1728,
+  "name": "Maître de la voie des alliés",
+  "ds": 264
+ },
+ {
+  "key": "challenge-779",
+  "cat": "challenge",
+  "id": 779,
+  "name": "Des combats qui s'intensifient",
+  "ds": 176
+ },
+ {
+  "key": "challenge-1732",
+  "cat": "challenge",
+  "id": 1732,
+  "name": "Tremblez ! Duel colossal",
+  "ds": 65
+ },
+ {
+  "key": "challenge-1707",
+  "cat": "challenge",
+  "id": 1707,
+  "name": "Défie les limites ! Festival de combats",
+  "ds": 86
+ },
+ {
+  "key": "challenge-793",
+  "cat": "challenge",
+  "id": 793,
+  "name": "Batailles palpitantes d'héroïnes",
+  "ds": 68
+ },
+ {
+  "key": "challenge-765",
+  "cat": "challenge",
+  "id": 765,
+  "name": "Retour de flamme des souhaits ! Naissance des dragons maléfiques",
+  "ds": 89
+ },
+ {
+  "key": "challenge-1727",
+  "cat": "challenge",
+  "id": 1727,
+  "name": "Saurez-vous le démasquer ?! Clones de Gogeta",
+  "ds": 12
+ },
+ {
+  "key": "challenge-1722",
+  "cat": "challenge",
+  "id": 1722,
+  "name": "Batailles spéciales 2025",
+  "ds": 53
+ },
+ {
+  "key": "challenge-1724",
+  "cat": "challenge",
+  "id": 1724,
+  "name": "Ordre et justice dans un univers déformé",
+  "ds": 11
+ },
+ {
+  "key": "challenge-781",
+  "cat": "challenge",
+  "id": 781,
+  "name": "La colère divine et la volonté mortelle",
+  "ds": 88
+ },
+ {
+  "key": "challenge-1704",
+  "cat": "challenge",
+  "id": 1704,
+  "name": "Ennemis surpuissants endurcis aux combats",
+  "ds": 100
+ },
+ {
+  "key": "challenge-1705",
+  "cat": "challenge",
+  "id": 1705,
+  "name": "10e anniversaire ! Batailles d'anniversaire",
+  "ds": 117
+ },
+ {
+  "key": "challenge-750",
+  "cat": "challenge",
+  "id": 750,
+  "name": "Épiques ! Sublimes ! L'assemblée des dieux de la destruction",
+  "ds": 90
+ },
+ {
+  "key": "challenge-796",
+  "cat": "challenge",
+  "id": 796,
+  "name": "Dragon Ball Z – bataille commémorative Édition Films",
+  "ds": 60
+ },
+ {
+  "key": "challenge-786",
+  "cat": "challenge",
+  "id": 786,
+  "name": "Dragon Ball Super – bataille commémorative Édition Films",
+  "ds": 40
+ },
+ {
+  "key": "challenge-798",
+  "cat": "challenge",
+  "id": 798,
+  "name": "Chair de poule ! Éveil du démon",
+  "ds": 63
+ },
+ {
+  "key": "challenge-761",
+  "cat": "challenge",
+  "id": 761,
+  "name": "Réveil de l'horreur ! Cell Max",
+  "ds": 97
+ },
+ {
+  "key": "challenge-788",
+  "cat": "challenge",
+  "id": 788,
+  "name": "Freezer : combat furieux",
+  "ds": 81
+ },
+ {
+  "key": "challenge-768",
+  "cat": "challenge",
+  "id": 768,
+  "name": "Balayés en un coup ! Entraînement face aux Saibaimen",
+  "ds": 34
+ },
+ {
+  "key": "challenge-762",
+  "cat": "challenge",
+  "id": 762,
+  "name": "Esprit combatif Saiyan contre le plus féroce des orgueils",
+  "ds": 61
+ },
+ {
+  "key": "challenge-741",
+  "cat": "challenge",
+  "id": 741,
+  "name": "Son Goku : combat furieux – Saga GT",
+  "ds": 125
+ },
+ {
+  "key": "challenge-742",
+  "cat": "challenge",
+  "id": 742,
+  "name": "Vegeta : combat furieux",
+  "ds": 125
+ },
+ {
+  "key": "challenge-711",
+  "cat": "challenge",
+  "id": 711,
+  "name": "Dokkan ! Punch Machine !",
+  "ds": 151
+ },
+ {
+  "key": "challenge-712",
+  "cat": "challenge",
+  "id": 712,
+  "name": "Son Goku : combat furieux",
+  "ds": 170
+ },
+ {
+  "key": "challenge-1783",
+  "cat": "challenge",
+  "id": 1783,
+  "name": "Strike x Impact",
+  "ds": 10
+ },
+ {
+  "key": "challenge-1781",
+  "cat": "challenge",
+  "id": 1781,
+  "name": "Terreur imminente ! L'apparition des cyborgs",
+  "ds": 41
+ },
+ {
+  "key": "challenge-1777",
+  "cat": "challenge",
+  "id": 1777,
+  "name": "Anéantis leurs ambitions ! Contre l'armée de Babidi",
+  "ds": 24
+ },
+ {
+  "key": "challenge-1776",
+  "cat": "challenge",
+  "id": 1776,
+  "name": "La transformation du Majin légendaire",
+  "ds": 35
+ },
+ {
+  "key": "challenge-1774",
+  "cat": "challenge",
+  "id": 1774,
+  "name": "Combats de recrutement : Cell Junior",
+  "ds": 26
+ },
+ {
+  "key": "challenge-1773",
+  "cat": "challenge",
+  "id": 1773,
+  "name": "Combats de recrutement : Commando Ginyu",
+  "ds": 22
+ },
+ {
+  "key": "challenge-1770",
+  "cat": "challenge",
+  "id": 1770,
+  "name": "Plan secret du capitaine pour semer le chaos",
+  "ds": 16
+ },
+ {
+  "key": "challenge-1767",
+  "cat": "challenge",
+  "id": 1767,
+  "name": "Ultime bataille de choix Dokkan",
+  "ds": 26
+ },
+ {
+  "key": "challenge-1764",
+  "cat": "challenge",
+  "id": 1764,
+  "name": "Menace sur la nouvelle planète Namek ! Transpercez la super armure",
+  "ds": 32
+ },
+ {
+  "key": "challenge-1763",
+  "cat": "challenge",
+  "id": 1763,
+  "name": "SUPER HERO : Bataille au sommet !!",
+  "ds": 36
+ },
+ {
+  "key": "challenge-1759",
+  "cat": "challenge",
+  "id": 1759,
+  "name": "Invasion d'une armée de métal",
+  "ds": 50
+ },
+ {
+  "key": "challenge-1758",
+  "cat": "challenge",
+  "id": 1758,
+  "name": "Révélation du dieu de la destruction",
+  "ds": 14
+ },
+ {
+  "key": "challenge-1756",
+  "cat": "challenge",
+  "id": 1756,
+  "name": "Prolifération sans fin ?! La revanche des Saibaimen",
+  "ds": 11
+ },
+ {
+  "key": "challenge-1749",
+  "cat": "challenge",
+  "id": 1749,
+  "name": "Un voyage extraordinaire",
+  "ds": 38
+ },
+ {
+  "key": "challenge-1748",
+  "cat": "challenge",
+  "id": 1748,
+  "name": "Gardiens bloquant le chemin",
+  "ds": 18
+ },
+ {
+  "key": "challenge-1747",
+  "cat": "challenge",
+  "id": 1747,
+  "name": "Affrontez la gendarmerie ! Un Majin masqué débarque !",
+  "ds": 36
+ },
+ {
+  "key": "challenge-1739",
+  "cat": "challenge",
+  "id": 1739,
+  "name": "Le roi suprême des démons ouvre l'œil",
+  "ds": 32
+ },
+ {
+  "key": "challenge-1735",
+  "cat": "challenge",
+  "id": 1735,
+  "name": "40e anniversaire de DRAGON BALL – Batailles spéciales",
+  "ds": 23
+ },
+ {
+  "key": "challenge-1731",
+  "cat": "challenge",
+  "id": 1731,
+  "name": "Mort ou vif ! La planète de la loi du plus fort",
+  "ds": 42
+ },
+ {
+  "key": "challenge-1721",
+  "cat": "challenge",
+  "id": 1721,
+  "name": "MILLION ARENA – Combat individuel",
+  "ds": 12
+ },
+ {
+  "key": "challenge-1714",
+  "cat": "challenge",
+  "id": 1714,
+  "name": "Bataille palpitante Dokkan",
+  "ds": 16
+ },
+ {
+  "key": "challenge-799",
+  "cat": "challenge",
+  "id": 799,
+  "name": "SDBH – Batailles spéciales",
+  "ds": 37
+ },
+ {
+  "key": "challenge-794",
+  "cat": "challenge",
+  "id": 794,
+  "name": "Assaut furieux ! Échappez à la capture !",
+  "ds": 32
+ },
+ {
+  "key": "challenge-783",
+  "cat": "challenge",
+  "id": 783,
+  "name": "À l'attaque ! Le domaine des assassins",
+  "ds": 32
+ },
+ {
+  "key": "challenge-778",
+  "cat": "challenge",
+  "id": 778,
+  "name": "Anéantissement ! Déluge de combattants clonés",
+  "ds": 35
+ },
+ {
+  "key": "challenge-777",
+  "cat": "challenge",
+  "id": 777,
+  "name": "Ambitions du nouveau cyborg",
+  "ds": 28
+ },
+ {
+  "key": "challenge-766",
+  "cat": "challenge",
+  "id": 766,
+  "name": "9e anniversaire ! Batailles d'anniversaire",
+  "ds": 107
+ },
+ {
+  "key": "challenge-760",
+  "cat": "challenge",
+  "id": 760,
+  "name": "Recueil des combats épiques (2019)",
+  "ds": 84
+ }
+]
